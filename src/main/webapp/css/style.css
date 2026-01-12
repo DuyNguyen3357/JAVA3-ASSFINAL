@@ -1,0 +1,123 @@
+@charset "UTF-8";
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 100%;
+	margin: auto;
+	min-height: 100vh;
+}
+
+header {
+	background-color: rgb(254, 0, 0);
+	width: auto;
+	height: 50px;
+}
+header img{
+	padding-top: 5px;
+}
+.hi {
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+}
+
+nav a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    ;
+}
+
+article {
+   background-color: white;
+   min-height: 650px;
+   width: 65%;
+   float: left;
+   padding: 20px;
+   flex-grow: 1;
+}
+
+aside {
+   background-color: white;
+   min-height: 650px;
+   width: 35%;
+   float: right;
+}
+.sidebar-main-box {
+    background-color: #ffffff;      /* Nền trắng */
+    border: 1px solid #e0e0e0;      /* Viền xám nhạt */
+    padding: 20px;                  /* Cách lề bên trong */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Thêm bóng mờ */
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Khoảng cách giữa các phần tin */
+}
+.newsletter-box {
+    background-color: #e6f7ec; /* Màu xanh lá nhạt */
+    border: 1px solid #c3e6cb;  /* Viền xanh lá */
+    color: #0f5132;             /* Chữ xanh lá đậm */
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    margin-top: 20px; /* Khoảng cách với box tin ở trên */
+    cursor: pointer;  /* Biến thành con trỏ tay */
+}
+    .sidebar-news-item {
+    display: flex;         /* Dùng Flexbox: chia cột ảnh / chữ */
+    align-items: flex-start; /* Căn lề trên */
+    margin-bottom: 15px;   /* Khoảng cách giữa các tin */
+}
+
+/* Style cho ảnh (bên trái) */
+.sidebar-news-image {
+    width: 100px;          /* Cố định chiều rộng ảnh */
+    height: 75px;          /* Cố định chiều cao (bạn có thể đổi số) */
+    object-fit: cover;     /* Chống méo hình */
+    margin-right: 10px;    /* Khoảng cách với tiêu đề */
+    flex-shrink: 0;        /* Không co ảnh khi tiêu đề dài */
+    border-radius: 5px;    /* Bo góc */
+    border: 1px solid #eee; /* Thêm viền mỏng */
+}
+
+/*  Style cho tiêu đề (link 'a' bên phải) */
+.sidebar-news-title {
+    flex-grow: 1;          /* Cho phép tiêu đề chiếm hết phần còn lại */
+    font-size: 1.25rem;     /* Cỡ chữ nhỏ */
+    font-weight: bold;
+    color: #333;            /* Màu chữ */
+    text-decoration: none;
+    line-height: 1.4;      /* Giãn dòng 1 chút cho dễ đọc */
+}
+
+.sidebar-news-title:hover {
+    color: #0d6efd;        /* Đổi màu khi rê chuột */
+    text-decoration: underline;
+}
+
+.newsletter-box:hover {
+    background-color: #d1ecdd; /* Đổi màu khi rê chuột */}
+footer {
+   background: rgb(254, 0, 0);
+   padding: 15px;
+   text-align: center;
+   width: 100%;
+   clear: both;
+   color: white;
+}

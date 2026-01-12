@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- WARNING: Eclipse auto-generated file.
+              Any modifications will be overwritten.
+              To include a user specific buildfile here, simply create one in the same
+              directory with the processing instruction <?eclipse.ant.import?>
+              as the first entry and export the buildfile again. --><project basedir="." default="build" name="ASS">
+    <property environment="env"/>
+    <property name="ECLIPSE_HOME" value="C:/Users/Admin/eclipse/jee-2025-09/eclipse/"/>
+    <property name="debuglevel" value="source,lines,vars"/>
+    <property name="target" value="21"/>
+    <property name="source" value="21"/>
+    <path id="Server Runtime [Apache Tomcat v10.1].libraryclasspath">
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/annotations-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina-ant.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina-ha.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina-ssi.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina-storeconfig.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina-tribes.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/catalina.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/ecj-4.27.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/el-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/jakartaee-migration-1.0.9-shaded.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/jasper-el.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/jasper.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/jaspic-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/jsp-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/servlet-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-coyote-ffm.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-coyote.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-dbcp.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-cs.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-de.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-es.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-fr.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-ja.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-ko.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-pt-BR.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-ru.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-i18n-zh-CN.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-jdbc.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-jni.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-util-scan.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-util.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/tomcat-websocket.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/websocket-api.jar"/>
+        <pathelement location="../../../apache-tomcat-10.1.42/lib/websocket-client-api.jar"/>
+    </path>
+    <path id="Maven Dependencies.libraryclasspath">
+        <pathelement location="C:/Users/Admin/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.1.0/jakarta.servlet-api-6.1.0.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/com/microsoft/sqlserver/mssql-jdbc/12.6.3.jre11/mssql-jdbc-12.6.3.jre11.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/org/glassfish/web/jakarta.servlet.jsp.jstl/3.0.1/jakarta.servlet.jsp.jstl-3.0.1.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/jakarta/el/jakarta.el-api/5.0.0/jakarta.el-api-5.0.0.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/org/projectlombok/lombok/1.18.18/lombok-1.18.18.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/com/sun/mail/jakarta.mail/2.0.1/jakarta.mail-2.0.1.jar"/>
+        <pathelement location="C:/Users/Admin/.m2/repository/com/sun/activation/jakarta.activation/2.0.1/jakarta.activation-2.0.1.jar"/>
+    </path>
+    <path id="ASS.classpath">
+        <pathelement location="target/classes"/>
+        <path refid="Server Runtime [Apache Tomcat v10.1].libraryclasspath"/>
+        <pathelement location="target/test-classes"/>
+        <path refid="Maven Dependencies.libraryclasspath"/>
+    </path>
+    <target name="init">
+        <mkdir dir="target/classes"/>
+        <mkdir dir="target/test-classes"/>
+        <copy includeemptydirs="false" todir="target/classes">
+            <fileset dir="src/main/java">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/classes">
+            <fileset dir="src/main/resources">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+                <exclude name="**"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/test-classes">
+            <fileset dir="src/test/java">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+            </fileset>
+        </copy>
+        <copy includeemptydirs="false" todir="target/test-classes">
+            <fileset dir="src/test/resources">
+                <exclude name="**/*.launch"/>
+                <exclude name="**/*.java"/>
+                <exclude name="**"/>
+            </fileset>
+        </copy>
+    </target>
+    <target name="clean">
+        <delete dir="target/classes"/>
+        <delete dir="target/test-classes"/>
+    </target>
+    <target depends="clean" name="cleanall"/>
+    <target depends="build-subprojects,build-project" name="build"/>
+    <target name="build-subprojects"/>
+    <target depends="init" name="build-project">
+        <echo message="${ant.project.name}: ${ant.file}"/>
+        <javac debug="true" debuglevel="${debuglevel}" destdir="target/classes" includeantruntime="false" source="${source}" target="${target}">
+            <src path="src/main/java"/>
+            <src path="src/main/resources"/>
+            <exclude name="**"/>
+            <classpath refid="ASS.classpath"/>
+        </javac>
+        <javac debug="true" debuglevel="${debuglevel}" destdir="target/test-classes" includeantruntime="false" source="${source}" target="${target}">
+            <src path="src/test/java"/>
+            <src path="src/test/resources"/>
+            <exclude name="**"/>
+            <classpath refid="ASS.classpath"/>
+        </javac>
+    </target>
+    <target description="Build all projects which reference this project. Useful to propagate changes." name="build-refprojects"/>
+    <target description="copy Eclipse compiler jars to ant lib directory" name="init-eclipse-compiler">
+        <copy todir="${ant.library.dir}">
+            <fileset dir="${ECLIPSE_HOME}/plugins" includes="org.eclipse.jdt.core_*.jar"/>
+        </copy>
+        <unzip dest="${ant.library.dir}">
+            <patternset includes="jdtCompilerAdapter.jar"/>
+            <fileset dir="${ECLIPSE_HOME}/plugins" includes="org.eclipse.jdt.core_*.jar"/>
+        </unzip>
+    </target>
+    <target description="compile project with Eclipse compiler" name="build-eclipse-compiler">
+        <property name="build.compiler" value="org.eclipse.jdt.core.JDTCompilerAdapter"/>
+        <antcall target="build"/>
+    </target>
+</project>
